@@ -1,0 +1,16 @@
+Примеры URL для тестирования:
+
+1. Apple iPhone:
+https://www.apple.com/iphone-15-pro/
+
+2. Samsung Galaxy:
+https://www.samsung.com/smartphones/galaxy-s24/
+
+3. Российские маркетплейсы (нужно указать конкретный товар):
+https://www.wildberries.ru
+https://www.ozon.ru
+https://market.yandex.ru
+
+4. Простой тест:
+https://example.com
+

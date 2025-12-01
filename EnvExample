@@ -1,0 +1,5 @@
+# OpenAI API Configuration
+# Получите ключ на https://proxyapi.ru или https://proxyapi.ru/dashboard
+# API endpoint уже настроен в коде: https://api.proxyapi.ru/openai/v1
+OPENAI_API_KEY=your_openai_api_key_here
+
